@@ -2,6 +2,7 @@ export interface Project {
   id: string;
   title: string;
   brand: string;
+  agency?: string;
   category: string;
   description: string;
   tags: string[];

@@ -31,7 +31,7 @@ export default function Skills() {
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <span className="text-xs font-mono font-medium text-[#574F53]">
-                    0{index + 1}
+                    {String(index + 1).padStart(2, '0')}
                   </span>
                   <span className="text-[11px] font-medium text-[#574F53] bg-[#FFF9F5] px-2.5 py-0.5 rounded-full border border-[#241F21]/6">
                     {skill.category}

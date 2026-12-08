@@ -118,7 +118,7 @@ export default function ProjectModal({
               <div className="flex items-center gap-2">
                 <FileText className="w-4 h-4 text-[#7C284C]" />
                 <span className="font-semibold uppercase tracking-wider">
-                  Publicis Groupe / Account Strategy Deck
+                  {project.agency || 'L & K Saatchi & Saatchi (Publicis)'} / Account Strategy Deck
                 </span>
               </div>
               <span className="text-xs font-mono text-[#7C284C]">
@@ -136,7 +136,7 @@ export default function ProjectModal({
                 </p>
                 <div className="flex items-center gap-2 text-xs font-medium text-[#574F53]">
                   <span className="w-2 h-2 rounded-full bg-[#7C284C]" />
-                  <span>Conducted during Publicis Groupe internship</span>
+                  <span>Conducted during {project.agency || 'L & K Saatchi & Saatchi (Publicis)'} internship</span>
                 </div>
               </div>
 

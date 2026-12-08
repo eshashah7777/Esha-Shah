@@ -216,6 +216,128 @@ export const PROJECTS: Project[] = [
       badgeBg: '#E0F2FE',
       badgeText: '#0369A1'
     }
+  },
+  {
+    id: 'iconiq-white',
+    title: 'Campaign Ideation & Concert Creatives',
+    brand: 'ICONiQ White (ABD)',
+    agency: 'BBH India (Publicis)',
+    category: 'Campaign Ideation & Creative Coordination',
+    description: 'Contributed creative ideas for festive and brand positioning campaign briefs, and coordinated promotional concert creatives for Shreya Ghoshal, Arijit Singh, and Karan Aujla.',
+    tags: ['Campaign Ideation', 'Creative Coordination', 'Concert Campaigns', 'Client Servicing'],
+    filterCategories: ['Creative', 'Advertising', 'Brand Research'],
+    accentColor: '#F4A7C1',
+    brief: 'Develop fresh creative concepts for two ICONiQ White briefs — a festive campaign (December–January) and a brand positioning campaign (December–March) — while managing promotional concert creatives.',
+    myRole: 'Contributed and pitched creative ideas during campaign development, coordinated with internal art teams, and managed client feedback and follow-ups for live concert creatives.',
+    approach: {
+      research: 'Reviewed the festive (December–January) and brand positioning (December–March) briefs alongside live music event creative requirements.',
+      analysis: 'Aligned creative pitches with brand tone and consolidated client feedback across promotional deliverables for Shreya Ghoshal, Arijit Singh, and Karan Aujla concerts.',
+      insight: 'Tight coordination between account servicing and internal art teams ensures timely creative turnarounds across fast-moving festive and concert calendars.'
+    },
+    deliverables: [
+      'Festive Campaign Creative Ideas (Dec–Jan)',
+      'Brand Positioning Pitch Concepts (Dec–Mar)',
+      'Concert Promotional Creatives Coordination',
+      'Client Feedback & Revision Follow-ups'
+    ],
+    keyTakeaway: 'Clear brief interpretation paired with structured art-team follow-ups keeps multi-brief campaigns and live concert creatives aligned on schedule.',
+    slideTheme: {
+      bg: '#FFF2F5',
+      border: '#F4A7C1',
+      badgeBg: '#FCE7F0',
+      badgeText: '#7C284C'
+    }
+  },
+  {
+    id: 'officers-choice-abd',
+    title: 'KV Development, Film & Corporate Collaterals',
+    brand: "Officer's Choice & ABD",
+    agency: 'BBH India (Publicis)',
+    category: 'Account Management & Creative Production',
+    description: "Managed end-to-end account coordination for Officer's Choice Whisky Key Visuals, supported Officer's Choice Blue film revisions, and updated ABDM and ABDL corporate brochures.",
+    tags: ['Key Visuals', 'Film Production', 'Corporate Collaterals', 'Feedback Management'],
+    filterCategories: ['Advertising', 'Creative', 'Brand Research'],
+    accentColor: '#C9B6E4',
+    brief: "Coordinate end-to-end creative deliverables across Allied Blenders & Distillers' flagship portfolio — Officer's Choice Whisky, Officer's Choice Blue, and ABDM/ABDL corporate collaterals.",
+    myRole: 'Received client briefs, reviewed Key Visuals (KVs), consolidated multi-stakeholder feedback, supported film development revisions, and updated corporate brochures.',
+    approach: {
+      research: 'Mapped client brief requirements across print/KV, film development, and corporate brochure touchpoints for OCW, OCB, ABDM, and ABDL.',
+      analysis: 'Consolidated and distilled client feedback rounds into clear, actionable revision notes for internal creative and production teams.',
+      insight: 'Centralized feedback consolidation prevents miscommunication across parallel workstreams and sharpens visual and film execution.'
+    },
+    deliverables: [
+      "Officer's Choice Whisky Key Visuals (KVs) Coordination",
+      "Officer's Choice Blue Film Revision Tracking",
+      'ABDM & ABDL Corporate Brochure Updates',
+      'Consolidated Client Feedback Logs'
+    ],
+    keyTakeaway: 'Effective account management bridges client expectations and creative execution through precise brief translation and disciplined revision tracking.',
+    slideTheme: {
+      bg: '#F8F5FD',
+      border: '#C9B6E4',
+      badgeBg: '#EDE9FE',
+      badgeText: '#5B21B6'
+    }
+  },
+  {
+    id: 'tbz',
+    title: 'Jewellery Competitor Scan & Talent Research',
+    brand: 'Tribhuvandas Bhimji Zaveri (TBZ)',
+    agency: 'BBH India (Publicis)',
+    category: 'Competitive & Advertising Research',
+    description: 'Conducted competitor communication scans across Tanishq, Kalyan Jewellers, ORRA, and CaratLane, alongside talent research on Sara Arjun for a new campaign brief.',
+    tags: ['Competitor Analysis', 'Advertising Research', 'Talent Research', 'Jewellery'],
+    filterCategories: ['Competitive Research', 'Advertising', 'Brand Research'],
+    accentColor: '#D9E8C5',
+    brief: 'Benchmark fine jewellery advertising and communication across major retail competitors and evaluate celebrity talent alignment for an upcoming TBZ campaign brief.',
+    myRole: 'Scanned competitor messaging across Tanishq, Kalyan Jewellers, ORRA, and CaratLane, and compiled background and brand-fit research on Bollywood actor Sara Arjun.',
+    approach: {
+      research: 'Audited recent advertising campaigns, positioning angles, and visual narratives across national and modern-retail jewellery players.',
+      analysis: 'Compared traditional heritage storytelling with contemporary everyday-jewellery messaging while assessing Sara Arjun’s appeal against the brief.',
+      insight: 'Understanding both legacy and digital-first jewellery voices helps carve distinct positioning while matching talent choices to evolving audience sensibilities.'
+    },
+    deliverables: [
+      'Competitor Communication Scan (Tanishq, Kalyan, ORRA, CaratLane)',
+      'Jewellery Category Advertising Matrix',
+      'Talent Research Profile (Sara Arjun)'
+    ],
+    keyTakeaway: 'Pairing category-wide competitive intelligence with targeted talent research equips creative teams to build culturally relevant campaign pitches.',
+    slideTheme: {
+      bg: '#F7FAF3',
+      border: '#D9E8C5',
+      badgeBg: '#ECFCCB',
+      badgeText: '#3F6212'
+    }
+  },
+  {
+    id: 'birla',
+    title: 'Multi-Location Real Estate Account Coordination',
+    brand: 'Birla',
+    agency: 'BBH India (Publicis)',
+    category: 'End-to-End Account Coordination',
+    description: 'Handled end-to-end account coordination and multiple rounds of client feedback across three distinct projects — Khar, Taranya (Thane-Belapur), and Evara (Sarjapur).',
+    tags: ['Account Management', 'Project Coordination', 'Feedback Management', 'Client Servicing'],
+    filterCategories: ['Advertising', 'Digital', 'Brand Research'],
+    accentColor: '#A8D8EA',
+    brief: 'Manage seamless day-to-day account coordination and structured client feedback cycles simultaneously across three regional real estate developments.',
+    myRole: 'Owned end-to-end account coordination, tracked deliverables, managed multiple rounds of client feedback, and kept timelines aligned across Khar, Taranya, and Evara.',
+    approach: {
+      research: 'Reviewed project briefs and creative requirements tailored to each property market — Khar, Taranya (Thane-Belapur), and Evara (Sarjapur).',
+      analysis: 'Organized project-specific feedback loops and revision schedules so distinct location nuances stayed intact across deliverables.',
+      insight: 'Multi-location portfolios demand disciplined version tracking and clear client communication to keep every project moving without bottlenecks.'
+    },
+    deliverables: [
+      'Khar Project Account Coordination',
+      'Taranya (Thane-Belapur) Feedback & Delivery Management',
+      'Evara (Sarjapur) Multi-Round Revision Tracking'
+    ],
+    keyTakeaway: 'Structured multi-project coordination turns complex, parallel feedback cycles into smooth, predictable agency delivery.',
+    slideTheme: {
+      bg: '#F0F8FC',
+      border: '#A8D8EA',
+      badgeBg: '#E0F2FE',
+      badgeText: '#0369A1'
+    }
   }
 ];
 
@@ -228,17 +350,30 @@ export const EXPERIENCES: ExperienceItem[] = [
     featured: true,
     badge: 'Featured Agency Experience',
     highlights: [
-      'Supporting account management, brand communication, and campaign execution for Allied Blenders & Distillers (OCW, ICONiQ White, OCB).',
-      'Assisting with client servicing, competitive tracking, and category research for Tribhuvandas Bhimji Zaveri.',
-      'Contributing to brand strategy, consumer insights, and account deliverables for Birla.',
-      'Collaborating with cross-functional agency teams on research synthesis, benchmarking, and client presentation decks.'
+      'ICONiQ White & Concert Campaigns: Contributed creative ideas for two campaign briefs — a festive campaign (December–January) and a brand positioning campaign (December–March) — as part of the creative development process. Also coordinated with internal art teams and managed client feedback and follow-ups for promotional creatives associated with Shreya Ghoshal, Arijit Singh, and Karan Aujla concerts.',
+      "Officer's Choice Blue: Supported the film development process by communicating client feedback and coordinating revisions with the internal team.",
+      "Officer's Choice Whisky: Managed end-to-end account coordination, from receiving client briefs to reviewing Key Visuals (KVs), consolidating feedback, and communicating revisions to the creative team.",
+      'ABD Corporate Collaterals: Worked on revisions and updates to ABDM and ABDL corporate brochures.',
+      'TBZ: Conducted competitor communication scans and advertising research across Tanishq, Kalyan Jewellers, ORRA, and CaratLane. Also researched Bollywood actor Sara Arjun in response to a new campaign brief.',
+      'Birla: Handled end-to-end account coordination and multiple rounds of client feedback for projects across three locations — Khar, Taranya (Thane-Belapur), and Evara (Sarjapur).'
     ],
     skills: [
+      { name: 'Account Management', icon: 'Users' },
       { name: 'Client Servicing', icon: 'Briefcase' },
-      { name: 'Brand Strategy', icon: 'Lightbulb' },
-      { name: 'Competitive Research', icon: 'BarChart3' },
-      { name: 'Campaign Coordination', icon: 'Layers' },
-      { name: 'Account Management', icon: 'Users' }
+      { name: 'Creative Coordination', icon: 'Layers' },
+      { name: 'Campaign Ideation', icon: 'Lightbulb' },
+      { name: 'Competitor Analysis', icon: 'BarChart3' },
+      { name: 'Market Research', icon: 'Search' },
+      { name: 'Brief Interpretation', icon: 'FileText' },
+      { name: 'Feedback Management', icon: 'MessageCircle' },
+      { name: 'Key Visual Development', icon: 'Eye' },
+      { name: 'Project Coordination', icon: 'CheckCircle2' }
+    ],
+    projects: [
+      { brand: 'ICONiQ White (ABD)', task: 'Campaign ideation & concert creatives coordination', projectId: 'iconiq-white' },
+      { brand: "Officer's Choice & ABD", task: 'KV development, film revisions & corporate collaterals', projectId: 'officers-choice-abd' },
+      { brand: 'TBZ', task: 'Jewellery competitor scan & talent research', projectId: 'tbz' },
+      { brand: 'Birla', task: 'Multi-location project & feedback coordination', projectId: 'birla' }
     ]
   },
   {
@@ -355,6 +490,69 @@ export const SKILLS: SkillItem[] = [
     title: 'Presentation / Deck Development',
     shortDesc: 'Crafting clear, compelling visual narratives and executive pitch decks that make data stick.',
     category: 'Account Management',
+    color: '#7C284C'
+  },
+  {
+    id: 'account-management',
+    title: 'Account Management',
+    shortDesc: 'Managing end-to-end agency workflows from brief intake through final client delivery across multiple brands.',
+    category: 'Account Servicing',
+    color: '#7C284C'
+  },
+  {
+    id: 'client-servicing',
+    title: 'Client Servicing',
+    shortDesc: 'Maintaining proactive client communication, managing follow-ups, and keeping stakeholders aligned on timelines.',
+    category: 'Client Relations',
+    color: '#F4A7C1'
+  },
+  {
+    id: 'creative-coordination',
+    title: 'Creative Coordination',
+    shortDesc: 'Partnering with internal art, film, and copy teams to translate client requirements into polished creative assets.',
+    category: 'Creative Operations',
+    color: '#C9B6E4'
+  },
+  {
+    id: 'campaign-ideation',
+    title: 'Campaign Ideation',
+    shortDesc: 'Developing and pitching fresh concepts for festive and brand positioning briefs during creative development.',
+    category: 'Creative Strategy',
+    color: '#A8D8EA'
+  },
+  {
+    id: 'market-research',
+    title: 'Market Research',
+    shortDesc: 'Scanning category landscapes, advertising trends, and talent fit to ground creative briefs in real insights.',
+    category: 'Research & Insights',
+    color: '#D9E8C5'
+  },
+  {
+    id: 'brief-interpretation',
+    title: 'Brief Interpretation',
+    shortDesc: 'Breaking down client objectives, deliverables, and tonal nuances into clear direction for internal teams.',
+    category: 'Strategic Planning',
+    color: '#F4A7C1'
+  },
+  {
+    id: 'feedback-management',
+    title: 'Feedback Management',
+    shortDesc: 'Consolidating multi-round client notes and communicating actionable revisions across print, film, and digital.',
+    category: 'Account Operations',
+    color: '#C9B6E4'
+  },
+  {
+    id: 'key-visual-development',
+    title: 'Key Visual Development',
+    shortDesc: 'Reviewing Key Visuals (KVs), aligning visual hierarchy with briefs, and steering creative revisions to approval.',
+    category: 'Visual & Brand',
+    color: '#A8D8EA'
+  },
+  {
+    id: 'project-coordination',
+    title: 'Project Coordination',
+    shortDesc: 'Orchestrating parallel workstreams, concert creatives, and corporate collaterals across multi-location accounts.',
+    category: 'Execution & Delivery',
     color: '#7C284C'
   }
 ];

@@ -69,15 +69,29 @@ export default function Experience({ onSelectProject: _onSelectProject }: Experi
                   Key Responsibilities & Deliverables
                 </span>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  {exp.highlights.map((highlight, idx) => (
-                    <li
-                      key={idx}
-                      className="flex items-start gap-2.5 text-xs sm:text-sm text-[#574F53] bg-[#FFF9F5] p-3 rounded-2xl border border-[#241F21]/6"
-                    >
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#7C284C] mt-2 shrink-0" />
-                      <span>{highlight}</span>
-                    </li>
-                  ))}
+                  {exp.highlights.map((highlight, idx) => {
+                    const colonIndex = highlight.indexOf(': ');
+                    const hasLabel = colonIndex > 0 && colonIndex < 35;
+                    const label = hasLabel ? highlight.slice(0, colonIndex) : null;
+                    const body = hasLabel ? highlight.slice(colonIndex + 2) : highlight;
+
+                    return (
+                      <li
+                        key={idx}
+                        className="flex items-start gap-2.5 text-xs sm:text-sm text-[#574F53] bg-[#FFF9F5] p-3.5 rounded-2xl border border-[#241F21]/6 leading-relaxed"
+                      >
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#7C284C] mt-2 shrink-0" />
+                        <span>
+                          {label && (
+                            <strong className="font-semibold text-[#241F21]">
+                              {label}:{' '}
+                            </strong>
+                          )}
+                          {body}
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
 
