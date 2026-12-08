@@ -224,7 +224,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: 'bbh-india',
     company: 'BBH India (Publicis)',
     role: 'Account Management Intern',
-    period: 'October 2026 – January 2027',
+    period: 'October 2026 – December 2026',
     featured: true,
     badge: 'Featured Agency Experience',
     highlights: [
